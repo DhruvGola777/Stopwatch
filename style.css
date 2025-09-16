@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins',sans-serif;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    background: linear-gradient(135deg,rgb(25, 25, 250),rgba(7, 7, 7, 0.918));
+}
+.container{
+    height: 450px;
+    width: 500px;
+    border-radius: 30px;
+    color: aliceblue;
+    background-color: black;
+    border: 2px solid white;
+}
+h2{
+    text-align: center;
+    font-size: 70px;
+}
+.textDiv{
+    text-align: center;
+    display: flex;
+    justify-content: space-evenly;
+    margin: 30px 30px 40px 30px ;
+}
+.p{
+    font-size: 30px;
+}
+#Timer{
+    text-align: center;
+    font-size: 100px;
+    margin: 50px 30px 30px 30px;
+    background: linear-gradient(to right,#fa2dfe,#5017f9,#2461fd,#602dfb,#fb2cff);
+    background-size: 200%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: animate-gradient 2.5s linear infinite;
+}
+@keyframes animate-gradient {
+    to{
+        background-position: 200%;
+    }
+}
+.buttons{
+    display: flex;   
+    justify-content: space-around;
+}
+#start{
+    font-size: 40px;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 30px;
+    border: 2px solid white;
+    background-color: transparent;
+    color:white;
+}
+#stop{
+    border-radius: 30px;
+    font-size: 40px;
+    margin: 10px;
+    padding: 10px;
+    color: white;
+    border: 2px solid white;
+    background-color: transparent;
+}
+#reset{
+    border-radius: 30px;
+    font-size: 40px;
+    margin: 10px;
+    padding: 8px;
+    color: white;
+    border: 2px solid white;
+    background-color: transparent
+}
